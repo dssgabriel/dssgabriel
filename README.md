@@ -5,28 +5,34 @@ I am a PhD candidate at CEA — the French Atomic Energy and Alternative Energie
 I hold an MSc in High Performance Computing & Simulation from [Paris-Saclay University](https://www.chps.uvsq.fr/), and I also have a BSc in Computer Science from [University of Versailles](https://www.uvsq.fr/licence-informatique).
 
 ### Currently working on
-- Tiled layouts for C++23 `std::mdspan`
+- Custom layouts with N-dimensional tiling for `std::mdspan` in C++
 - Kokkos + MPI/NCCL interoperability within the [kokkos-comm](https://www.github.com/kokkos/kokkos-comm.git) project
 
 ### Centers of interest
 - CPU & GPU microarchitecture design
 - Performance optimization & micro-benchmarking for heterogeneous systems
 - High-performance data structures & algorithms
-- Memory layout & management
+- Data layout & memory management
 - Software engineering best practices
 
 ### Programming languages
 - C and C++
 - Rust
 - Python
-- AArch64, x86-64 and a bit of RV64 (especially SIMD ISA extensions)
+- AArch64 and x86-64 assembly, particularly SIMD ISA extensions
 
 ### Frameworks
 - Kokkos
-- MPI
-- NCCL
-- CUDA/HIP
+- MPI/NCCL
 - OpenMP
+- CUDA/HIP
+- OpenCL/SYCL
+
+### Tools
+- CMake (expert against my will)
+- Git/Jujutsu
+- Typst
+- Spack
 
 ---
 <div align="center">
