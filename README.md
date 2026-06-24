@@ -1,38 +1,19 @@
 ## Hello there!
 
-I am a PhD candidate at CEA — the French Atomic Energy and Alternative Energies Commission. My research focuses on managing data structure representations within heterogeneous architectures for exascale-class HPC workloads.
+I am a PhD candidate at CEA — the French Atomic Energy and alternative energies Commission. My research focuses on managing data structure representations for heterogeneous architectures at exascale.
 
-I hold an MSc in High Performance Computing & Simulation from [Paris-Saclay University](https://www.chps.uvsq.fr/), and I also have a BSc in Computer Science from [University of Versailles](https://www.uvsq.fr/licence-informatique).
+I hold an MSc in High Performance Computing & Simulation from [Paris-Saclay University](https://www.chps.uvsq.fr/), and a BSc in Computer Science from [University of Versailles](https://www.uvsq.fr/licence-informatique).
 
 ### Currently working on
-- Custom layouts with N-dimensional tiling for `std::mdspan` in C++
-- Kokkos + MPI/NCCL interoperability within the [kokkos-comm](https://www.github.com/kokkos/kokkos-comm.git) project
+- Implementing $N$-dimensional [tiled layouts](https://github.com/cea-hpc/layout-tiled) for C++23 `std::mdspan`
+- Maintaining the [kokkos-comm](https://github.com/kokkos/kokkos-comm) project for Kokkos + MPI/NCCL/RCCL interoperability 
 
-### Centers of interest
-- CPU & GPU microarchitecture design
-- Performance optimization & micro-benchmarking for heterogeneous systems
+### Interests
+- Parallel & distributed programming
+- Microprocessor/HW accelerator architecture
+- Performance optimization & micro-benchmarking
 - High-performance data structures & algorithms
-- Data layout & memory management
-- Software engineering best practices
-
-### Programming languages
-- C and C++
-- Rust
-- Python
-- AArch64 and x86-64 assembly, particularly SIMD ISA extensions
-
-### Frameworks
-- Kokkos
-- MPI/NCCL
-- OpenMP
-- CUDA/HIP
-- OpenCL/SYCL
-
-### Tools
-- CMake (expert against my will)
-- Git/Jujutsu
-- Typst
-- Spack
+- Software Engineering 
 
 ---
 <div align="center">
