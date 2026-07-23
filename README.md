@@ -1,16 +1,16 @@
 ## Hello there!
 
-I am a PhD candidate at CEA — the French Atomic Energy and alternative energies Commission. My research focuses on managing data structure representations for heterogeneous architectures at exascale.
+I am a PhD candidate at CEA — the French Atomic Energy and alternative energies Commission. My research focuses on designing abstractions for data movement and layout to support performance-portable programming models for exascale HPC workloads.
 
 I hold an MSc in High Performance Computing & Simulation from [Paris-Saclay University](https://www.chps.uvsq.fr/), and a BSc in Computer Science from [University of Versailles](https://www.uvsq.fr/licence-informatique).
 
 ### Currently working on
-- Implementing $N$-dimensional [tiled layouts](https://github.com/cea-hpc/layout-tiled) for C++23 `std::mdspan`
-- Maintaining the [kokkos-comm](https://github.com/kokkos/kokkos-comm) project for Kokkos + MPI/NCCL/RCCL interoperability 
+- $N$-dimensional [tiled layouts](https://github.com/cea-hpc/layout-tiled) for C++23 `std::mdspan`
+- [kokkos-comm](https://github.com/kokkos/kokkos-comm) for Kokkos + MPI/NCCL/RCCL interoperability 
 
 ### Interests
 - Parallel & distributed programming
-- Microprocessor/HW accelerator architecture
+- Microprocessor/accelerator architecture
 - Performance optimization & micro-benchmarking
 - High-performance data structures & algorithms
 - Software Engineering 
