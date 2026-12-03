@@ -13,8 +13,8 @@ My PhD research focuses on **data and execution abstractions for performance-por
 * **[Kokkos Comm](https://github.com/kokkos/kokkos-comm)**   
   A performance-portable communication interface for the Kokkos ecosystem, providing a unified abstraction over communication backends such as **MPI, NCCL, and RCCL**.
 
-* **[N-dimensional tiled layouts](https://github.com/cea-hpc/layout-tiled)**   
-  Generic N-dimensional tiled layouts for C++23 `std::mdspan`, designed to express blocked data organizations through a portable and composable abstraction.
+* **[Iai](https://github.com/dssgabriel/iai)**   
+  Generic N-dimensional tiled layouts and layout-aware execution library for `std::mdspan`, designed to express multidimensional computations over blocked data structure organizations through an efficient, intuitive, portable and composable abstraction.
 
 ## 🔬 Interests
 
