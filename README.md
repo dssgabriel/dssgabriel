@@ -1,6 +1,6 @@
-### 👋 Hello there! I'm Gabriel.
+### Hey, I'm Gabriel
 
-**HPC Software Engineer · PhD Candidate @ CEA/DAM**
+**HPC Research Engineer · PhD Candidate @ CEA/DAM**
 
 ---
 
@@ -11,10 +11,10 @@ My PhD research focuses on **data and execution abstractions for performance-por
 ## 🚀 Current work
 
 * **[Kokkos Comm](https://github.com/kokkos/kokkos-comm)**   
-  A performance-portable communication interface for the Kokkos ecosystem, providing a unified abstraction over communication backends such as **MPI, NCCL, and RCCL**.
+  A performance-portable communication interface for the Kokkos ecosystem, providing a unified abstraction over communication backends such as **MPI and \*CCLs**.
 
 * **[Iai](https://github.com/dssgabriel/iai)**   
-  Generic N-dimensional tiled layouts and layout-aware execution library for `std::mdspan`, designed to express multidimensional computations over blocked data structure organizations through an efficient, intuitive, portable and composable abstraction.
+  Generic N-dimensional tiled storage and layout-aware execution library for `std::mdspan`, designed to bridge multidimensional computations and blocked data structure organizations through an efficient, intuitive and composable abstraction.
 
 ## 🔬 Interests
 
